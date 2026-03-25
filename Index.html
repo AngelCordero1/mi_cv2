@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ángel Cordero | Portafolio</title>
+
+<style>
+:root{
+--primary:#0a3d5c;
+--accent:#00d4ff;
+--bg:#f4f8fb;
+--text:#1a1a1a;
+}
+
+body{
+margin:0;
+font-family:Segoe UI, sans-serif;
+background:var(--bg);
+color:var(--text);
+}
+
+/* NAV */
+header{
+background:var(--primary);
+color:white;
+padding:1rem;
+position:sticky;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+max-width:1100px;
+margin:auto;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+/* HERO */
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+padding:4rem 2rem;
+max-width:1100px;
+margin:auto;
+gap:2rem;
+align-items:center;
+}
+
+.hero h1{
+font-size:2.8rem;
+}
+
+.hero span{
+color:var(--accent);
+}
+
+.hero p{
+line-height:1.7;
+}
+
+.btn{
+padding:10px 20px;
+border:none;
+background:var(--primary);
+color:white;
+cursor:pointer;
+margin-right:10px;
+border-radius:6px;
+}
+
+/* SECTIONS */
+.section{
+max-width:1100px;
+margin:auto;
+padding:4rem 2rem;
+}
+
+.title{
+font-size:2rem;
+margin-bottom:2rem;
+border-bottom:3px solid var(--accent);
+display:inline-block;
+}
+
+/* CARDS */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* HERO VISUAL BLOCK */
+.hero-visual{
+height:300px;
+border-radius:12px;
+background: linear-gradient(135deg, #0a3d5c, #00d4ff);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:1.2rem;
+text-align:center;
+padding:20px;
+}
+
+/* FOOTER */
+footer{
+background:var(--primary);
+color:white;
+text-align:center;
+padding:2rem;
+margin-top:3rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero{
+grid-template-columns:1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div><b>Ángel Cordero</b></div>
+<div>
+<a href="#inicio">Inicio</a>
+<a href="#acerca">Acerca</a>
+<a href="#formacion">Formación</a>
+<a href="#intereses">Intereses</a>
+</div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+<div>
+<h1>Hola, soy <span>Ángel Cordero</span></h1>
+<p>
+Estudiante de 2do semestre de Ingeniería en Pesquerías en la Universidad Autónoma de Baja California Sur (UABCS). 
+Interesado en el mar, el aprendizaje continuo y el desarrollo dentro de las ciencias marinas.
+</p>
+<button class="btn" onclick="scrollToSection('formacion')">Ver formación</button>
+<button class="btn" onclick="scrollToSection('intereses')">Mis intereses</button>
+</div>
+
+<div class="hero-visual">
+🌊 Ingeniería en Pesquerías  
+<br><br>
+Aprendizaje • Mar • Futuro
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="acerca" class="section">
+<h2 class="title">Acerca de mí</h2>
+
+<p>
+Mi nombre es Ángel Cordero Arce. Actualmente curso el 2do semestre de Ingeniería en Pesquerías en la UABCS. 
+Me interesa el conocimiento relacionado con el mar, la naturaleza y el aprendizaje aplicado en campo.
+</p>
+
+<p>
+Me encuentro en constante formación, desarrollando habilidades académicas y prácticas, explorando distintas áreas de mi carrera 
+y fortaleciendo mi perfil como estudiante de ingeniería.
+</p>
+</section>
+
+<!-- FORMACION -->
+<section id="formacion" class="section">
+<h2 class="title">Formación</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Ingeniería en Pesquerías</h3>
+<p><b>UABCS</b></p>
+<p>
+Estudiante activo en proceso de formación dentro del área de Ciencias del Mar y la Tierra.
+</p>
+</div>
+
+<div class="card">
+<h3>Desarrollo Académico</h3>
+<p>
+Construcción de bases en ciencias, pensamiento lógico y aprendizaje técnico.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- INTERESES -->
+<section id="intereses" class="section">
+<h2 class="title">Intereses y Aprendizaje</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Ciencias Marinas</h3>
+<p>
+Interés en comprender ecosistemas marinos, especies y su entorno.
+</p>
+</div>
+
+<div class="card">
+<h3>Aprendizaje en Campo</h3>
+<p>
+Participación en actividades prácticas y observación directa del entorno natural.
+</p>
+</div>
+
+<div class="card">
+<h3>Crecimiento Académico</h3>
+<p>
+Desarrollo constante de habilidades y conocimientos dentro de la ingeniería.
+</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Ángel Cordero | Ingeniería en Pesquerías | UABCS</p>
+</footer>
+
+<script>
+function scrollToSection(id){
+document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
